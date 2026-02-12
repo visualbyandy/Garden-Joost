@@ -1,0 +1,7 @@
+{
+  "name": "Garden Joost",
+  "description": "A premium, minimalist e-commerce experience for cold-pressed juices, smoothies, and healthy snacks. Modern, fresh, and health-focused design.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
